@@ -1,0 +1,13 @@
+[project]
+name = "st-notes-maker"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.13"
+dependencies = [
+    "openai>=1.106.1",
+    "openai-agents>=0.2.11",
+    "streamlit>=1.49.1",
+    "youtube-transcript-api>=1.2.2",
+    "yt-dlp>=2025.9.5",
+]
